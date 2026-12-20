@@ -55,6 +55,24 @@ const experiences: ExperienceItem[] = [
   },
   {
     id: 3,
+    role: "Full Stack Developer / PM & QA",
+    company: "CodeLinden",
+    type: "Volunteer",
+    duration: "5 mos",
+    period: "May 2025 – Sep 2025",
+    location: "Brisbane, Australia",
+    mode: "Remote",
+    bullets: [
+      "Developed a booking system using PHP, JavaScript, Jest, and ScyllaDB, focusing on migration, testing, and reliability.",
+      "Migrated 3,000+ lines of PHP to JavaScript while preserving complex booking logic and functionality.",
+      "Implemented 25+ unit tests and exposed 20+ booking methods via HTML for structured testing.",
+      "Led a team of 4 engineers to deliver an AWS Chime integration server, coordinating development, QA sessions, and technical guidance.",
+      "Orchestrated end-to-end testing of ChatManager across 30+ chat and messaging features.",
+    ],
+    skills: ["PHP", "JavaScript", "Jest", "ScyllaDB", "AWS Chime"],
+  },
+  {
+    id: 4,
     role: "Software Development Team Lead",
     company: "AAiT Innovation Center",
     type: "Full-time",
@@ -72,7 +90,7 @@ const experiences: ExperienceItem[] = [
     skills: ["React Native", "ASP.NET Core", "MongoDB", "Team Leadership"],
   },
   {
-    id: 4,
+    id: 5,
     role: "Software Engineer Intern",
     company: "Xceltech Solution",
     type: "Internship",
@@ -88,7 +106,7 @@ const experiences: ExperienceItem[] = [
     skills: ["ASP.NET Core", "REST APIs", "SQL Server", "Git"],
   },
   {
-    id: 5,
+    id: 6,
     role: "Competitive Programming & Software Dev",
     company: "A2SV | Africa to Silicon Valley (Backed by Google)",
     type: "Program",

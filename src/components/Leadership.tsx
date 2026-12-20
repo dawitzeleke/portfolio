@@ -42,20 +42,6 @@ const leadershipData: LeadershipItem[] = [
       "Delivered lectures and provided hands-on support during laboratory sessions to strengthen students' understanding of programming concepts.",
     ],
   },
-  {
-    id: 4,
-    role: "Full Stack Developer / PM & QA",
-    organization: "CodeLinden",
-    period: "May 2025 – Sep 2025",
-    location: "Brisbane, Australia (Remote)",
-    bullets: [
-      "Developed a booking system using PHP, JavaScript, Jest, and ScyllaDB, focusing on migration, testing, and reliability.",
-      "Migrated 3,000+ lines of PHP to JavaScript while preserving complex booking logic and functionality.",
-      "Implemented 25+ unit tests and exposed 20+ booking methods via HTML for structured testing.",
-      "Led a team of 4 engineers to deliver an AWS Chime integration server, coordinating development, QA sessions, and technical guidance.",
-      "Orchestrated end-to-end testing of ChatManager across 30+ chat and messaging features.",
-    ],
-  },
 ];
 
 const Leadership = (): JSX.Element => {

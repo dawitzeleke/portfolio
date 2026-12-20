@@ -124,7 +124,7 @@ const Contact = (): JSX.Element => {
               <label
                 className="text-xs uppercase tracking-wider"
                 htmlFor="contact-name"
-                style={{ color: "var(--text-faint)" }}
+                style={{ color: "var(--text-muted)" }}
               >
                 Name
               </label>
@@ -133,19 +133,14 @@ const Contact = (): JSX.Element => {
                 type="text"
                 name="name"
                 placeholder="Your name"
-                className="mt-2 w-full rounded-lg px-4 py-3 text-sm focus:border-emerald-500/40 focus:outline-none focus:ring-1 focus:ring-emerald-500/20 transition-colors"
-                style={{
-                  border: "1px solid var(--input-border)",
-                  backgroundColor: "var(--input-bg)",
-                  color: "var(--input-text)",
-                }}
+                className="form-input mt-2"
               />
             </div>
             <div>
               <label
                 className="text-xs uppercase tracking-wider"
                 htmlFor="contact-email"
-                style={{ color: "var(--text-faint)" }}
+                style={{ color: "var(--text-muted)" }}
               >
                 Email
               </label>
@@ -154,19 +149,14 @@ const Contact = (): JSX.Element => {
                 type="email"
                 name="email"
                 placeholder="you@company.com"
-                className="mt-2 w-full rounded-lg px-4 py-3 text-sm focus:border-emerald-500/40 focus:outline-none focus:ring-1 focus:ring-emerald-500/20 transition-colors"
-                style={{
-                  border: "1px solid var(--input-border)",
-                  backgroundColor: "var(--input-bg)",
-                  color: "var(--input-text)",
-                }}
+                className="form-input mt-2"
               />
             </div>
             <div>
               <label
                 className="text-xs uppercase tracking-wider"
                 htmlFor="contact-message"
-                style={{ color: "var(--text-faint)" }}
+                style={{ color: "var(--text-muted)" }}
               >
                 Message
               </label>
@@ -175,12 +165,7 @@ const Contact = (): JSX.Element => {
                 name="message"
                 placeholder="Tell me about your project..."
                 rows={6}
-                className="mt-2 w-full rounded-lg px-4 py-3 text-sm focus:border-emerald-500/40 focus:outline-none focus:ring-1 focus:ring-emerald-500/20 transition-colors resize-none"
-                style={{
-                  border: "1px solid var(--input-border)",
-                  backgroundColor: "var(--input-bg)",
-                  color: "var(--input-text)",
-                }}
+                className="form-input mt-2 resize-none"
               />
             </div>
 

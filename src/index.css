@@ -8,6 +8,8 @@
    Theme tokens — dark is default, .light overrides
    ─────────────────────────────────────────────── */
 :root {
+  color-scheme: dark;
+
   /* Surfaces */
   --bg-primary:    #0b0f10;
   --bg-raised:     #111513;
@@ -63,9 +65,12 @@
   --btn-primary-text: #0b0f10;
 
   /* Input */
-  --input-bg:          rgba(255, 255, 255, 0.02);
-  --input-border:      rgba(255, 255, 255, 0.08);
-  --input-placeholder: rgba(255, 255, 255, 0.20);
+  --input-bg:          rgba(255, 255, 255, 0.04);
+  --input-bg-focus:    rgba(255, 255, 255, 0.06);
+  --input-autofill-bg: #15191a;
+  --input-border:      rgba(255, 255, 255, 0.12);
+  --input-border-hover: rgba(255, 255, 255, 0.22);
+  --input-placeholder: rgba(255, 255, 255, 0.35);
   --input-text:        #ffffff;
 
   /* Logo box */
@@ -107,6 +112,8 @@
 
 /* ── Light mode overrides ───────────────────── */
 :root.light {
+  color-scheme: light;
+
   /* Surfaces */
   --bg-primary:    #f8f9fa;
   --bg-raised:     #ffffff;
@@ -163,8 +170,11 @@
 
   /* Input */
   --input-bg:          rgba(0, 0, 0, 0.03);
+  --input-bg-focus:    #ffffff;
+  --input-autofill-bg: #f0f1f3;
   --input-border:      rgba(0, 0, 0, 0.12);
-  --input-placeholder: rgba(0, 0, 0, 0.30);
+  --input-border-hover: rgba(0, 0, 0, 0.22);
+  --input-placeholder: rgba(0, 0, 0, 0.35);
   --input-text:        #1a1a2e;
 
   /* Logo box */
@@ -354,6 +364,44 @@
   }
   .theme-toggle:hover svg {
     transform: rotate(15deg) scale(1.1);
+  }
+
+  /* Form inputs (theme-aware including dark-mode autofill & focus) */
+  .form-input {
+    @apply w-full rounded-lg px-4 py-3 text-sm transition-colors duration-200;
+    border: 1px solid var(--input-border);
+    background-color: var(--input-bg);
+    color: var(--input-text);
+    caret-color: #34d399;
+  }
+  .form-input::placeholder {
+    color: var(--input-placeholder);
+    opacity: 1;
+  }
+  .form-input:hover {
+    border-color: var(--input-border-hover);
+  }
+  .form-input:focus {
+    outline: none;
+    border-color: rgba(16, 185, 129, 0.45);
+    background-color: var(--input-bg-focus);
+    box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.15);
+  }
+  .form-input:-webkit-autofill,
+  .form-input:-webkit-autofill:hover,
+  .form-input:-webkit-autofill:active {
+    -webkit-text-fill-color: var(--input-text);
+    -webkit-box-shadow: 0 0 0 1000px var(--input-autofill-bg) inset;
+    box-shadow: 0 0 0 1000px var(--input-autofill-bg) inset;
+    caret-color: #34d399;
+    transition: background-color 9999s ease-out 0s, color 9999s ease-out 0s;
+  }
+  .form-input:-webkit-autofill:focus {
+    -webkit-text-fill-color: var(--input-text);
+    -webkit-box-shadow: 0 0 0 1000px var(--input-autofill-bg) inset, 0 0 0 2px rgba(16, 185, 129, 0.15);
+    box-shadow: 0 0 0 1000px var(--input-autofill-bg) inset, 0 0 0 2px rgba(16, 185, 129, 0.15);
+    caret-color: #34d399;
+    transition: background-color 9999s ease-out 0s, color 9999s ease-out 0s;
   }
 }
 
